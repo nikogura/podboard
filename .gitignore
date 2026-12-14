@@ -24,8 +24,6 @@ yarn-error.log*
 .next/
 out/
 
-# Production build
-dist/
 
 # Runtime data
 pids
@@ -160,8 +158,7 @@ jspm_packages/
 # OS
 .DS_Store
 
-# Built UI files (these should be built during CI/deployment)
-pkg/ui/dist/
+# The generated UI is committed (see make build-ui); only its build cache is not
 pkg/ui/.next/
 pkg/ui/node_modules/
 
@@ -170,3 +167,7 @@ release-assets/
 *.tar.gz
 *.zip
 checksums.txt
+pkg/ui/dist/cache/
+
+# Pinned lint tools and reproducibility scratch
+bin/

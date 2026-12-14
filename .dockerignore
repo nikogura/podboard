@@ -1,0 +1,10 @@
+# Only committed inputs reach the image build: no git history, no node modules, no scratch.
+.git
+bin/
+release-assets/
+podboard
+pkg/ui/node_modules/
+pkg/ui/.next/
+pkg/ui/dist/cache/
+*.tar.gz
+*.zip
