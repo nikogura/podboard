@@ -1,0 +1,12 @@
+# aspis configuration for this repository.
+#
+# The oracle is the Makefile's lint and test targets, which the gate would run by default; they
+# are declared here so the choice is visible. build-ui is deliberately not part of it: it runs
+# npm ci and reaches the network, and the embedded UI is a build input the Go tests already
+# consume. The repository is not hermetic today, and does not need to be yet; when it is, the
+# UI build joins the oracle.
+checks:
+  - name: lint
+    run: make lint
+  - name: test
+    run: make test
